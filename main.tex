@@ -1,0 +1,197 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={The Fifth Protocol - Rapport d'investigation},
+    pdfauthor={Cheima Khalifa}
+}
+
+\title{The Fifth Protocol\\Rapport d'investigation}
+\author{Cheima Khalifa}
+\date{Décembre 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.3\textwidth]{personal image.jpeg}
+    \caption{Cheima Khalifa, auteure du rapport.}
+    \label{fig:author}
+\end{figure}
+
+\section{Introduction}
+
+Ce rapport présente l'enquête menée dans le cadre du
+mini-projet \emph{The Fifth Protocol}. L'objectif est
+d'identifier l'invité qui pourrait ne pas être humain
+en comparant les profils, les données médicales,
+le journal d'accès et les archives.
+
+\section{Dossier des suspects}
+
+La figure~\ref{fig:guests} présente les quatre invités.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.46\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4cm,keepaspectratio]{guest_1.png}
+        \caption*{Invité 1 : Daniel Mercer}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.46\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4cm,keepaspectratio]{guest_2.png}
+        \caption*{Invité 2 : Elena Moretti}
+    \end{minipage}
+
+    \medskip
+
+    \begin{minipage}[t]{0.46\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4cm,keepaspectratio]{guest_3.png}
+        \caption*{Invité 3 : Adrian Cole}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.46\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4cm,keepaspectratio]{guest_4.png}
+        \caption*{Invité 4 : Claire Bennett}
+    \end{minipage}
+    \caption{Photographies des quatre invités.}
+    \label{fig:guests}
+\end{figure}
+
+\begin{itemize}
+    \item \textbf{Daniel Mercer :} 29 ans, ingénieur
+    mécanicien britannique. Il s'est montré tendu
+    pendant l'interrogatoire.
+
+    \item \textbf{Elena Moretti :} 32 ans, chercheuse
+    médicale italienne. Elle est devenue émotionnelle
+    pendant l'interrogatoire.
+
+    \item \textbf{Adrian Cole :} 27 ans, analyste de
+    données canadien. Son historique professionnel
+    est partiellement vérifié et il est resté
+    inhabituellement calme.
+
+    \item \textbf{Claire Bennett :} 41 ans, consultante
+    juridique française. Elle a coopéré avec le
+    personnel de sécurité.
+\end{itemize}
+
+\section{Analyse médicale}
+
+L'indice de déviation biologique est défini par :
+
+\[
+B = 10|T-37| + |P-80|
+\]
+
+où $T$ est la température corporelle en degrés Celsius
+et $P$ le pouls au repos en battements par minute.
+
+Le tableau~\ref{tab:medical} présente les résultats.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Mesures médicales et indice de déviation.}
+    \label{tab:medical}
+    \begin{tabular}{lrrr}
+        \toprule
+        Invité & $T$ ($^\circ$C) & $P$ & $B$ \\
+        \midrule
+        Daniel Mercer & 36,8 & 82 & 4 \\
+        Elena Moretti  & 37,1 & 91 & 12 \\
+        Adrian Cole    & 35,6 & 48 & 46 \\
+        Claire Bennett & 36,7 & 76 & 7 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Exemple de calcul pour Adrian Cole :
+
+\begin{align*}
+B &= 10|35{,}6-37| + |48-80| \\
+  &= 10 \times 1{,}4 + 32 \\
+  &= 46
+\end{align*}
+
+L'invité 3 possède l'indice le plus élevé.
+Cependant, cet indice ne suffit pas à lui seul
+pour établir la conclusion.
+
+\section{Journal d'accès}
+
+Les événements importants concernant l'invité 3
+sont les suivants :
+
+\begin{enumerate}
+    \item 01:51 : accès refusé au secteur D.
+    \item 01:52 : nouvelle tentative d'accès.
+    \item 01:53 : vérification biométrique lancée.
+    \item 01:54 : échec de la vérification.
+    \item 01:55 : demande de dérogation manuelle.
+    \item 01:57 : interruption du flux caméra.
+    \item 02:01 : badge détecté près de la sortie
+    du secteur D.
+\end{enumerate}
+
+\section{Analyse des archives}
+
+Les archives apportent des éléments supplémentaires :
+
+\begin{itemize}
+    \item \textbf{Ligne 9 :} une image de surveillance
+    a été partiellement corrompue.
+    \item \textbf{Ligne 10 :} une comparaison du sujet
+    avec les observations de la caméra est suggérée.
+    \item \textbf{Ligne 11 :} une activité du badge
+    de l'invité 3 est détectée près du secteur D.
+    \item \textbf{Ligne 12 :} le scanner biométrique
+    a terminé un autotest après l'incident.
+    \item \textbf{Ligne 14 :} la caméra 05 a enregistré
+    un mouvement à 02:03.
+\end{itemize}
+
+Ces éléments doivent être comparés au journal
+d'accès. Le mouvement enregistré ne permet pas
+d'identifier à lui seul la personne concernée.
+
+\section{Conclusion}
+
+Dans le cadre de cette enquête fictive, l'invité
+le plus suspect est \textbf{Adrian Cole}.
+
+Trois sources soutiennent cette hypothèse :
+
+\begin{enumerate}
+    \item \textbf{Rapport médical :} son indice
+    biologique est de 46, le plus élevé des
+    quatre invités.
+    \item \textbf{Journal d'accès :} il présente
+    plusieurs événements inhabituels liés au
+    secteur D et à la vérification biométrique.
+    \item \textbf{Profils et archives :} son
+    parcours est partiellement vérifié et son
+    badge a été détecté près du secteur D.
+\end{enumerate}
+
+Ces indices rendent l'hypothèse plausible dans
+le scénario, sans constituer une preuve certaine
+pris isolément.
+
+\end{document}
